@@ -86,8 +86,6 @@ DB_PASSWORD=your_postgres_password
 DB_NAME=dailytask
 
 JWT_SECRET=replace_with_your_long_random_secret
-
-HF_TOKEN=your_huggingface_router_token
 ```
 
 What each value means:
@@ -99,7 +97,6 @@ What each value means:
 - `DB_PASSWORD` - PostgreSQL password
 - `DB_NAME` - database name
 - `JWT_SECRET` - secret for login tokens
-- `HF_TOKEN` - optional, only needed if you want the AI route to work
 
 ## 6. Create tables
 
