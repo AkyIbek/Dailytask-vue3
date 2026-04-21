@@ -1,0 +1,43 @@
+# --- ОСНОВНОЕ (Исключение зависимостей и системных файлов) ---
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+.env
+.env.local
+.env.example
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- VS Code (если используете) ---
+.vscode/
+.history/
+
+# --- JetBrains (WebStorm/IntelliJ) ---
+.idea/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- NestJS / Backend ---
+dist/
+*.tsbuildinfo
+
+# --- Vue 3 / Frontend ---
+.output/
+.nuxt/
+.vite/
+
+# --- Прочее ---
+tmp/
+temp/
+*.sqlite
+*.sqlite-journal.env
+backend/.env

@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Akylbek Krasavchik",
+    "version": "1.0",
+    "description": "Меняет дизайн выбранного сайта",
+    "content_scripts": [
+      {
+        "matches": ["https://www.coursera.org/*"],
+        "css": ["content.css"]
+      }
+    ]
+  }
